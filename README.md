@@ -14,6 +14,13 @@ O site não é a publicação da tese. É uma versão de divulgação, reescrita
 formação em Direito e fiel ao argumento original. A versão oficial da tese está no repositório
 da Universidade de Lisboa: https://hdl.handle.net/10451/57093
 
+## Capturas do site
+
+![Abertura do site da tese em português (desktop)](docs/capturas/fase-3/B0-1440.jpg)
+
+- **Português:** [desktop](docs/capturas/fase-3/B0-1440.jpg) · [celular](docs/capturas/fase-3/B0-375.jpg)
+- **Inglês:** [desktop](docs/capturas/ingles/B0-1440.jpg) · [celular](docs/capturas/ingles/B0-375.jpg)
+
 ## Como foi feito
 
 Os textos foram adaptados para linguagem simples com apoio de inteligência artificial e revisados
